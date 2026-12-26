@@ -1,0 +1,27 @@
+@use 'variaveis' as *;
+
+// Botão padrão
+@mixin botao($fundo-botao: $verde, $cor-texto: $texto-botao) {
+  display: inline-block;
+  padding: 0.8em 1.5em;
+  background: $fundo-botao;
+  color: $cor-texto;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  border: 0;
+  border-radius: $raio;
+  cursor: pointer;
+}
+
+// Espaçamento das seções
+@mixin espacamento($vertical) {
+  padding: $vertical 5%;
+}
+
+// Media query
+@mixin tela($largura) {
+  @media (max-width: $largura) {
+    @content;
+  }
+}

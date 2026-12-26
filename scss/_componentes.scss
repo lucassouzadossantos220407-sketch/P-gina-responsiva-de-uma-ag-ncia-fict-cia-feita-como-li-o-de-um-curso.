@@ -1,0 +1,68 @@
+@use 'variaveis' as *;
+@use 'mixins' as *;
+
+// Imagem
+.imagem {
+  border-radius: $espacamento;
+}
+
+// Botão
+.botao {
+  @include botao;
+}
+
+// Card
+.card {
+  padding: calc($espacamento * 2);
+  background: $verde-escuro;
+  border-radius: calc($raio * 2);
+
+  &--destaque {
+    grid-column: span 2;
+    grid-row: span 2;
+    align-content: end;
+    background: $roxo;
+
+    @include tela($tela-grande) {
+      grid-row: span 1;
+    }
+
+    @include tela($tela-pequena) {
+      grid-column: span 1;
+    }
+  }
+
+  &__titulo--destaque {
+    font-size: 2.2rem;
+  }
+}
+
+// Depoimento
+.depoimento {
+  flex: 1 1 16rem;
+  padding: calc($espacamento * 1.5);
+  background: $painel;
+  border-left: 0.3rem solid $verde;
+
+  &__autor {
+    margin-top: $espacamento;
+    color: $verde;
+  }
+}
+
+// Formulário
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: calc($espacamento / 2);
+
+  &__campo {
+    width: 100%;
+    padding: 0.8rem;
+    font: inherit;
+    color: $fundo;
+    background: $branco;
+    border: 0.1rem solid $borda;
+    border-radius: $raio;
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "cloud",
+  "version": "1.0.0",
+  "description": "Página responsiva de uma agência fictícia, feita como lição de um curso.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucassouzadossantos220407-sketch/P-gina-responsiva-de-uma-ag-ncia-fict-cia-feita-como-li-o-de-um-curso..git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lucassouzadossantos220407-sketch/P-gina-responsiva-de-uma-ag-ncia-fict-cia-feita-como-li-o-de-um-curso./issues"
+  },
+  "homepage": "https://github.com/lucassouzadossantos220407-sketch/P-gina-responsiva-de-uma-ag-ncia-fict-cia-feita-como-li-o-de-um-curso.#readme",
+  "devDependencies": {
+    "sass": "^2.3.0"
+  }
+}

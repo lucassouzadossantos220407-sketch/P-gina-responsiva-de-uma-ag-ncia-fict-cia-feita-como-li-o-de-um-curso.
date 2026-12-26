@@ -1,0 +1,160 @@
+@use 'variaveis' as *;
+@use 'mixins' as *;
+
+// Seção
+.secao {
+  @include espacamento(calc($espacamento * 4));
+
+  &__titulo {
+    font-size: 2rem;
+    margin-bottom: $espacamento;
+  }
+}
+
+// Duas colunas
+.colunas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: calc($espacamento * 3);
+  align-items: center;
+
+  @include tela($tela-media) {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Topo
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  @include espacamento($espacamento);
+  background: $fundo-escuro;
+
+  &__logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: $verde;
+    text-decoration: none;
+  }
+
+  &__controle {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+
+    &:focus-visible + .topo__hamburguer {
+      outline: 0.2rem solid $foco;
+    }
+  }
+
+  &__hamburguer {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+
+    @include tela($tela-media) {
+      display: block;
+    }
+  }
+}
+
+// Menu
+.menu {
+  @include tela($tela-media) {
+    display: none;
+    width: 100%;
+  }
+
+  &__lista {
+    display: flex;
+    gap: calc($espacamento * 2);
+
+    @include tela($tela-media) {
+      flex-direction: column;
+      gap: $espacamento;
+      padding-top: $espacamento;
+    }
+  }
+
+  &__link {
+    text-decoration: none;
+
+    &:hover {
+      color: $verde;
+    }
+  }
+}
+
+@include tela($tela-media) {
+  .topo__controle:checked ~ .menu {
+    display: block;
+  }
+}
+
+// Banner
+.banner {
+  min-height: 80vh;
+
+  &__titulo {
+    font-size: clamp(2.2rem, 5vw, 4.5rem);
+    line-height: 1.1;
+  }
+
+  &__texto {
+    max-width: 32em;
+    margin: calc($espacamento * 1.5) 0;
+    font-size: 1.2rem;
+  }
+}
+
+// Sobre
+.sobre {
+  background: $painel;
+
+  &__lista {
+    margin-top: $espacamento;
+  }
+}
+
+// Serviços
+.servicos__grade {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: calc($espacamento / 2);
+
+  @include tela($tela-grande) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include tela($tela-pequena) {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Depoimentos
+.depoimentos__lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc($espacamento * 1.5);
+}
+
+// Contato
+.contato {
+  align-items: start;
+
+  &__endereco {
+    font-style: normal;
+  }
+}
+
+// Rodapé
+.rodape {
+  @include espacamento(calc($espacamento * 2));
+  text-align: center;
+  background: $fundo-escuro;
+}
