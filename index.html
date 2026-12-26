@@ -8,42 +8,42 @@
 </head>
 <body>
   <header class="topo">
-    <a class="logo" href="#home">▣ Pixel Verde</a>
-    <input type="checkbox" id="abre-menu" aria-label="Abrir menu">
-    <label for="abre-menu" class="hamburguer" aria-hidden="true">☰</label>
-    <nav aria-label="Principal">
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#sobre">Sobre nós</a></li>
-        <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#depoimentos">Depoimentos</a></li>
-        <li><a href="#contato">Contato</a></li>
+    <a class="topo__logo" href="#home">▣ Pixel Verde</a>
+    <input type="checkbox" id="abre-menu" class="topo__controle" aria-label="Abrir menu">
+    <label for="abre-menu" class="topo__hamburguer" aria-hidden="true">☰</label>
+    <nav class="menu" aria-label="Principal">
+      <ul class="menu__lista">
+        <li><a class="menu__link" href="#home">Home</a></li>
+        <li><a class="menu__link" href="#sobre">Sobre nós</a></li>
+        <li><a class="menu__link" href="#servicos">Serviços</a></li>
+        <li><a class="menu__link" href="#depoimentos">Depoimentos</a></li>
+        <li><a class="menu__link" href="#contato">Contato</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <section id="home" class="banner">
+    <section id="home" class="secao colunas banner">
       <div>
-        <h1>Seu negócio no próximo nível</h1>
-        <p>Criamos sites com a energia dos jogos: rápidos, marcantes e feitos para qualquer tela.</p>
+        <h1 class="banner__titulo">Seu negócio no próximo nível</h1>
+        <p class="banner__texto">Criamos sites com a energia dos jogos: rápidos, marcantes e feitos para qualquer tela.</p>
         <a class="botao" href="#contato">Pedir orçamento</a>
       </div>
-      <img src="imagens/banner-960.jpg"
+      <img class="imagem" src="imagens/banner-960.jpg"
            srcset="imagens/banner-480.jpg 480w, imagens/banner-960.jpg 960w, imagens/banner-1440.jpg 1440w"
            sizes="(max-width: 48em) 90vw, 45vw"
            width="960" height="640" alt="Mosaico colorido de blocos e círculos">
     </section>
 
-    <section id="sobre" class="sobre">
-      <img src="imagens/equipe-960.jpg"
+    <section id="sobre" class="secao colunas sobre">
+      <img class="imagem" src="imagens/equipe-960.jpg"
            srcset="imagens/equipe-480.jpg 480w, imagens/equipe-960.jpg 960w, imagens/equipe-1440.jpg 1440w"
            sizes="(max-width: 48em) 90vw, 45vw"
            width="960" height="640" loading="lazy" alt="Composição de peças coloridas que representa a equipe">
       <div>
-        <h2>Sobre nós</h2>
+        <h2 class="secao__titulo">Sobre nós</h2>
         <p>Somos uma agência pequena que une design e código para marcas que querem ser lembradas.</p>
-        <ul>
+        <ul class="sobre__lista">
           <li><strong>Clareza:</strong> explicamos cada etapa.</li>
           <li><strong>Criatividade:</strong> nada de site genérico.</li>
           <li><strong>Acessibilidade:</strong> feito para todas as pessoas.</li>
@@ -51,60 +51,60 @@
       </div>
     </section>
 
-    <section id="servicos">
-      <h2>Serviços</h2>
-      <div class="grade">
-        <article class="destaque"><h3>Criação de sites</h3><p>Sites responsivos, do planejamento à publicação.</p></article>
-        <article><h3>Identidade visual</h3><p>Logo, cores e tipografia.</p></article>
-        <article><h3>Redes sociais</h3><p>Conteúdo e calendário de postagens.</p></article>
-        <article><h3>Tráfego pago</h3><p>Anúncios com acompanhamento de resultados.</p></article>
-        <article><h3>Manutenção</h3><p>Atualizações e correções mensais.</p></article>
+    <section id="servicos" class="secao">
+      <h2 class="secao__titulo">Serviços</h2>
+      <div class="servicos__grade">
+        <article class="card card--destaque"><h3 class="card__titulo card__titulo--destaque">Criação de sites</h3><p>Sites responsivos, do planejamento à publicação.</p></article>
+        <article class="card"><h3 class="card__titulo">Identidade visual</h3><p>Logo, cores e tipografia.</p></article>
+        <article class="card"><h3 class="card__titulo">Redes sociais</h3><p>Conteúdo e calendário de postagens.</p></article>
+        <article class="card"><h3 class="card__titulo">Tráfego pago</h3><p>Anúncios com acompanhamento de resultados.</p></article>
+        <article class="card"><h3 class="card__titulo">Manutenção</h3><p>Atualizações e correções mensais.</p></article>
       </div>
     </section>
 
-    <section id="depoimentos">
-      <h2>Depoimentos</h2>
-      <div class="depoimentos">
-        <figure><blockquote>“O site novo trouxe mais pedidos no primeiro mês.”</blockquote><figcaption>Marina Costa, Doce Nuvem</figcaption></figure>
-        <figure><blockquote>“Entenderam a nossa marca de primeira.”</blockquote><figcaption>Rafael Lima, Arena Gamer</figcaption></figure>
-        <figure><blockquote>“Ficou ótimo no celular e no computador.”</blockquote><figcaption>Joana Alves, Studio Flor</figcaption></figure>
+    <section id="depoimentos" class="secao">
+      <h2 class="secao__titulo">Depoimentos</h2>
+      <div class="depoimentos__lista">
+        <figure class="depoimento"><blockquote class="depoimento__texto">“O site novo trouxe mais pedidos no primeiro mês.”</blockquote><figcaption class="depoimento__autor">Marina Costa, Doce Nuvem</figcaption></figure>
+        <figure class="depoimento"><blockquote class="depoimento__texto">“Entenderam a nossa marca de primeira.”</blockquote><figcaption class="depoimento__autor">Rafael Lima, Arena Gamer</figcaption></figure>
+        <figure class="depoimento"><blockquote class="depoimento__texto">“Ficou ótimo no celular e no computador.”</blockquote><figcaption class="depoimento__autor">Joana Alves, Studio Flor</figcaption></figure>
       </div>
     </section>
 
-    <section id="contato" class="contato">
+    <section id="contato" class="secao colunas contato">
       <div>
-        <h2>Contato</h2>
-        <address>
+        <h2 class="secao__titulo">Contato</h2>
+        <address class="contato__endereco">
           Rua dos Blocos, 123, São Paulo, SP<br>
           <a href="tel:+551100000000">(11) 0000-0000</a><br>
           <a href="mailto:contato@pixelverde.example">contato@pixelverde.example</a>
         </address>
       </div>
-      <form id="formulario">
+      <form class="formulario">
         <label for="nome">Nome</label>
-        <input id="nome" name="nome" required autocomplete="name">
+        <input class="formulario__campo" id="nome" name="nome" required autocomplete="name">
         <label for="email">E-mail</label>
-        <input id="email" name="email" type="email" required autocomplete="email">
+        <input class="formulario__campo" id="email" name="email" type="email" required autocomplete="email">
         <label for="mensagem">Mensagem</label>
-        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+        <textarea class="formulario__campo" id="mensagem" name="mensagem" rows="5" required></textarea>
         <button class="botao" type="submit">Enviar mensagem</button>
-        <p id="aviso" role="status"></p>
+        <p class="formulario__aviso" role="status"></p>
       </form>
     </section>
   </main>
 
-  <footer><p>Pixel Verde, agência fictícia criada para estudo.</p></footer>
+  <footer class="rodape"><p>Pixel Verde, agência fictícia criada para estudo.</p></footer>
 
   <script>
     // Fecha o menu ao clicar em um link
-    document.querySelectorAll("nav a").forEach(link =>
-      link.addEventListener("click", () => document.querySelector("#abre-menu").checked = false));
+    document.querySelectorAll(".menu__link").forEach(link =>
+      link.addEventListener("click", () => document.querySelector(".topo__controle").checked = false));
 
     // Simula o envio (não há backend)
-    const form = document.querySelector("#formulario");
+    const form = document.querySelector(".formulario");
     form.addEventListener("submit", event => {
       event.preventDefault();
-      document.querySelector("#aviso").textContent = "Formulário preenchido! Este é um envio de demonstração.";
+      document.querySelector(".formulario__aviso").textContent = "Formulário preenchido! Este é um envio de demonstração.";
       form.reset();
     });
   </script>
