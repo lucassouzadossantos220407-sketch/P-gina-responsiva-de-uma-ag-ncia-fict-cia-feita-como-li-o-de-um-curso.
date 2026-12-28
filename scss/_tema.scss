@@ -1,0 +1,48 @@
+// Tema "blocos": bordas retas, sombras duras e fonte pixelada nos títulos
+$tinta: #152a1e;
+$papel: #f3f8ee;
+$folha: #1f6b39;
+$lima: #b6f23a;
+$roxo: #4b3b9c;
+$amarelo: #ffd23f;
+$titulo: "Pixelify Sans", "Trebuchet MS", sans-serif;
+
+@mixin bloco($sombra: $tinta) {
+  border: 3px solid $tinta;
+  border-radius: 0;
+  box-shadow: 6px 6px 0 $sombra;
+}
+
+body { background: $papel; color: $tinta; font-family: "Atkinson Hyperlegible", system-ui, sans-serif; }
+:focus-visible, .topo__controle:focus-visible + .topo__hamburguer { outline: 3px solid $roxo; }
+
+.topo { background: $papel; border-bottom: 3px solid $tinta; }
+.topo__logo { color: $folha; font-family: $titulo; }
+.menu__link:hover { color: $folha; text-decoration: underline; text-underline-offset: 0.3em; }
+
+.secao__titulo, .banner__titulo, .card__titulo { font-family: $titulo; line-height: 1.15; }
+.secao__titulo { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
+
+.banner { background: $lima; border-bottom: 3px solid $tinta; }
+.imagem { @include bloco; }
+
+.botao {
+  @include bloco;
+  background: $amarelo;
+  color: $tinta;
+  &:hover { transform: translate(3px, 3px); box-shadow: 3px 3px 0 $tinta; }
+  &:active { transform: translate(6px, 6px); box-shadow: none; }
+}
+
+.sobre { background: $papel; }
+
+#servicos { background: $folha; color: #fff; border-block: 3px solid $tinta; }
+.servicos__grade { gap: 1.25rem; }
+.card { @include bloco; background: #fff; color: $tinta; }
+.card--destaque { background: $roxo; color: #fff; }
+
+.depoimento { @include bloco($folha); background: #fff; border-left-width: 3px; }
+.depoimento__autor { color: $folha; font-weight: 700; }
+
+.formulario__campo { border: 3px solid $tinta; border-radius: 0; }
+.rodape { background: $tinta; color: $papel; }
